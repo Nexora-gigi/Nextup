@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f5fb;
+    color: #25233a;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: #211d38;
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    font-size: 23px;
+    margin-bottom: 45px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a {
+    color: #c9c4dd;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #51447d;
+    color: white;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    color: #aaa3c4;
+    font-size: 13px;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+.topbar {
+    margin-bottom: 30px;
+}
+
+.greeting,
+.eyebrow {
+    color: #7663a8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.topbar h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.topbar p:last-child {
+    color: #77748a;
+}
+
+.welcome-card {
+    background: #e9e2fa;
+    border-radius: 16px;
+    padding: 35px;
+    margin-bottom: 35px;
+}
+
+.welcome-card h2 {
+    margin-bottom: 12px;
+}
+
+.welcome-card p {
+    color: #625c76;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+button {
+    background: #6650a4;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #514080;
+}
+
+.stats-section h2,
+.recommendations h2 {
+    margin-bottom: 18px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.stat-card,
+.recommendations {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #ebe8f2;
+}
+
+.stat-card p,
+.recommendations p {
+    color: #77748a;
+    font-size: 14px;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    margin-top: 12px;
+}
+
+@media (max-width: 750px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .main-content {
+        padding: 22px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

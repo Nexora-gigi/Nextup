@@ -1,0 +1,79 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dashboard | RecallRoute{% endblock %}
+
+{% block content %}
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <h2 class="logo">RecallRoute.</h2>
+
+        <nav>
+            <a href="/" class="active">Dashboard</a>
+            <a href="#">My Subjects</a>
+            <a href="#">Revision Plan</a>
+            <a href="#">My Progress</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Your learning journey, organised.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="greeting">YOUR LEARNING SPACE</p>
+                <h1>Welcome back!</h1>
+                <p>Let's make your study time count.</p>
+            </div>
+        </header>
+
+        <section class="welcome-card">
+            <div>
+                <p class="eyebrow">YOUR NEXT STEP</p>
+                <h2>Ready to make progress?</h2>
+                <p>Organise your subjects, track your understanding
+                   and discover what to revise next.</p>
+
+                <button type="button">Get started</button>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <h2>Your study overview</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Subjects</p>
+                    <h3>0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Topics to Revise</p>
+                    <h3>0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Sessions Completed</p>
+                    <h3>0</h3>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="recommendations">
+            <h2>Recommended for you</h2>
+            <p>Your personalised revision recommendations
+               will appear here.</p>
+        </section>
+
+    </main>
+
+</div>
+
+{% endblock %}
